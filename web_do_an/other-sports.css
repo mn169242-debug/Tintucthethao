@@ -1,0 +1,9 @@
+/* CSS riêng cho trang thể thao khác */
+
+.video-highlight {
+  margin-bottom: 20px;
+}
+
+.video-highlight iframe {
+  border-radius: 5px;
+}

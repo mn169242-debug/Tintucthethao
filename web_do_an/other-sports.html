@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thể Thao 24h - Thể thao khác</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="other-sports.css" />
+  </head>
+  <body>
+    <!-- Banner -->
+    <header>
+      <div class="banner">
+        <h1>THỂ THAO 24H</h1>
+        <p>Cập nhật tin tức thể thao mới nhất</p>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="football.html">Bóng đá</a></li>
+          <li><a href="other-sports.html" class="active">Thể thao khác</a></li>
+          <li><a href="schedule.html">Lịch thi đấu</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="content">
+        <!-- Left Navigation -->
+        <aside class="left-nav">
+          <h3>Môn thể thao</h3>
+          <ul>
+            <li><a href="#">Bóng rổ</a></li>
+            <li><a href="#">Tennis</a></li>
+            <li><a href="#">Bơi lội</a></li>
+            <li><a href="#">Điền kinh</a></li>
+            <li><a href="#">Cầu lông</a></li>
+            <li><a href="#">Bóng chuyền</a></li>
+          </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+          <h2>Thể thao khác</h2>
+
+          <article class="news-item">
+            <img src="images/other1.jpg" alt="Tin thể thao khác 1" />
+            <h3>Djokovic vô địch Australian Open</h3>
+            <p>
+              Tay vợt số 1 thế giới Novak Djokovic đã đánh bại Stefanos
+              Tsitsipas để giành chức vô địch Australian Open lần thứ 10...
+            </p>
+            <a href="#">Đọc thêm</a>
+          </article>
+
+          <article class="news-item">
+            <img src="images/other2.jpg" alt="Tin thể thao khác 2" />
+            <h3>VĐV Việt Nam giành HCV SEA Games môn bơi</h3>
+            <p>
+              VĐV Nguyễn Huy Hoàng đã xuất sắc giành HCV nội dung 1500m tự do
+              tại SEA Games 32...
+            </p>
+            <a href="#">Đọc thêm</a>
+          </article>
+
+          <article class="news-item">
+            <img src="images/other3.jpg" alt="Tin thể thao khác 3" />
+            <h3>Golden State Warriors vô địch NBA</h3>
+            <p>
+              Golden State Warriors đã đánh bại Boston Celtics với tỷ số 4-2 để
+              giành chức vô địch NBA mùa giải 2022...
+            </p>
+            <a href="#">Đọc thêm</a>
+          </article>
+        </main>
+
+        <!-- Right Navigation -->
+        <aside class="right-nav">
+          <h3>Video nổi bật</h3>
+          <div class="video-highlight">
+            <iframe
+              width="100%"
+              height="200"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="calendar">
+            <h3>Lịch</h3>
+            <div id="calendar-widget">
+              <!-- Calendar sẽ được thêm bằng JavaScript -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Về chúng tôi</h4>
+          <p>Thể Thao 24h - Website tin tức thể thao hàng đầu Việt Nam</p>
+        </div>
+        <div class="footer-section">
+          <h4>Liên kết</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="football.html">Bóng đá</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Kết nối</h4>
+          <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 Thể Thao 24h. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Calendar Widget
+      function generateCalendar() {
+        const calendarDiv = document.getElementById("calendar-widget");
+        const date = new Date();
+        const month = date.getMonth();
+        const year = date.getFullYear();
+
+        const monthNames = [
+          "Tháng 1",
+          "Tháng 2",
+          "Tháng 3",
+          "Tháng 4",
+          "Tháng 5",
+          "Tháng 6",
+          "Tháng 7",
+          "Tháng 8",
+          "Tháng 9",
+          "Tháng 10",
+          "Tháng 11",
+          "Tháng 12",
+        ];
+
+        let calendarHTML = `<div class="calendar-header">${monthNames[month]} ${year}</div>`;
+        calendarHTML += `<div class="calendar-days">${date.getDate()}</div>`;
+
+        calendarDiv.innerHTML = calendarHTML;
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        generateCalendar();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thể Thao- Liên hệ</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <!-- Banner -->
+    <header>
+      <div class="banner">
+        <h1>THỂ THAO</h1>
+        <p>Cập nhật tin tức thể thao mới nhất</p>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="football.html">Bóng đá</a></li>
+          <li><a href="other-sports.html">Thể thao khác</a></li>
+          <li><a href="schedule.html">Lịch thi đấu</a></li>
+          <li><a href="contact.html" class="active">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="content">
+        <!-- Left Navigation -->
+        <aside class="left-nav">
+          <h3>Thông tin liên hệ</h3>
+          <div class="contact-info">
+            <p><strong>Địa chỉ:</strong> 123 Đường ABC, Quận 1, TP.HCM</p>
+            <p><strong>Điện thoại:</strong> (028) 1234 5678</p>
+            <p><strong>Email:</strong> info@thethao24h.vn</p>
+            <p><strong>Giờ làm việc:</strong> 8:00 - 17:00, Thứ 2 - Thứ 6</p>
+          </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+          <h2>Liên hệ với chúng tôi</h2>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">Họ và tên:</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Số điện thoại:</label>
+              <input type="tel" id="phone" name="phone" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Chủ đề:</label>
+              <select id="subject" name="subject">
+                <option value="general">Thông tin chung</option>
+                <option value="advertise">Quảng cáo</option>
+                <option value="contribute">Đóng góp bài viết</option>
+                <option value="technical">Hỗ trợ kỹ thuật</option>
+                <option value="other">Khác</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Nội dung:</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Gửi liên hệ</button>
+          </form>
+        </main>
+
+        <!-- Right Navigation -->
+        <aside class="right-nav">
+          <h3>Theo dõi chúng tôi</h3>
+          <div class="social-media">
+            <a
+              href="https://www.facebook.com/facebook"
+              class="social-link facebook"
+              >Facebook</a
+            >
+            <a href="https://www.tiktok.com/vi-VN/" class="social-link twitter"
+              >Twitter</a
+            >
+            <a href="https://www.youtube.com/" class="social-link youtube"
+              >YouTube</a
+            >
+            <a href="https://www.instagram.com/" class="social-link instagram"
+              >Instagram</a
+            >
+          </div>
+
+          <div class="calendar">
+            <h3>Lịch</h3>
+            <div id="calendar-widget">
+              <!-- Calendar sẽ được thêm bằng JavaScript -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Về chúng tôi</h4>
+          <p>Thể Thao 24h - Website tin tức thể thao hàng đầu Việt Nam</p>
+        </div>
+        <div class="footer-section">
+          <h4>Liên kết</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="football.html">Bóng đá</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Kết nối</h4>
+          <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 Thể Thao 24h. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Calendar Widget
+      function generateCalendar() {
+        const calendarDiv = document.getElementById("calendar-widget");
+        const date = new Date();
+        const month = date.getMonth();
+        const year = date.getFullYear();
+
+        const monthNames = [
+          "Tháng 1",
+          "Tháng 2",
+          "Tháng 3",
+          "Tháng 4",
+          "Tháng 5",
+          "Tháng 6",
+          "Tháng 7",
+          "Tháng 8",
+          "Tháng 9",
+          "Tháng 10",
+          "Tháng 11",
+          "Tháng 12",
+        ];
+
+        let calendarHTML = `<div class="calendar-header">${monthNames[month]} ${year}</div>`;
+        calendarHTML += `<div class="calendar-days">${date.getDate()}</div>`;
+
+        calendarDiv.innerHTML = calendarHTML;
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        generateCalendar();
+
+        // Xử lý form liên hệ
+        const contactForm = document.querySelector(".contact-form");
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert(
+            "Cảm ơn bạn đã liên hệ! Chúng tôi sẽ phản hồi trong thời gian sớm nhất."
+          );
+          contactForm.reset();
+        });
+      });
+    </script>
+  </body>
+</html>
