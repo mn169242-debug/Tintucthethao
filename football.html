@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thể Thao 24h - Bóng đá</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="football.css" />
+  </head>
+  <body>
+    <!-- Banner -->
+    <header>
+      <div class="banner">
+        <h1>THỂ THAO 24H</h1>
+        <p>Cập nhật tin tức thể thao mới nhất</p>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="football.html" class="active">Bóng đá</a></li>
+          <li><a href="other-sports.html">Thể thao khác</a></li>
+          <li><a href="schedule.html">Lịch thi đấu</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="content">
+        <!-- Left Navigation -->
+        <aside class="left-nav">
+          <h3>Giải đấu</h3>
+          <ul>
+            <li><a href="#">Ngoại hạng Anh</a></li>
+            <li><a href="#">La Liga</a></li>
+            <li><a href="#">Serie A</a></li>
+            <li><a href="#">Bundesliga</a></li>
+            <li><a href="#">Ligue 1</a></li>
+            <li><a href="#">V.League</a></li>
+          </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+          <h2>Tin bóng đá</h2>
+
+          <article class="news-item">
+            <img src="images/football1.jpg" alt="Tin bóng đá 1" />
+            <h3>Việt Nam thắng Thái Lan 2-0</h3>
+            <p>
+              Đội tuyển Việt Nam đã có chiến thắng thuyết phục trước đối thủ
+              truyền kiếp Thái Lan tại vòng loại World Cup...
+            </p>
+            <a href="#">Đọc thêm</a>
+          </article>
+
+          <article class="news-item">
+            <img src="images/football2.jpg" alt="Tin bóng đá 2" />
+            <h3>Man City vô địch Ngoại hạng Anh</h3>
+            <p>
+              Man City chính thức lên ngôi vô địch Ngoại hạng Anh mùa giải
+              2022-23 sau chiến thắng trước Chelsea...
+            </p>
+            <a href="#">Đọc thêm</a>
+          </article>
+
+          <article class="news-item">
+            <img src="images/football3.jpg" alt="Tin bóng đá 3" />
+            <h3>Messi giành Quả bóng vàng thứ 8</h3>
+            <p>
+              Lionel Messi tiếp tục làm nên lịch sử khi giành Quả bóng vàng thứ
+              8 trong sự nghiệp...
+            </p>
+            <a href="#">Đọc thêm</a>
+          </article>
+        </main>
+
+        <!-- Right Navigation -->
+        <aside class="right-nav">
+          <h3>Bảng xếp hạng</h3>
+          <div class="ranking">
+            <table>
+              <tr>
+                <th>Đội</th>
+                <th>Điểm</th>
+              </tr>
+              <tr>
+                <td>Man City</td>
+                <td>89</td>
+              </tr>
+              <tr>
+                <td>Arsenal</td>
+                <td>84</td>
+              </tr>
+              <tr>
+                <td>Man United</td>
+                <td>75</td>
+              </tr>
+              <tr>
+                <td>Newcastle</td>
+                <td>71</td>
+              </tr>
+              <tr>
+                <td>Liverpool</td>
+                <td>67</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="calendar">
+            <h3>Lịch</h3>
+            <div id="calendar-widget">
+              <!-- Calendar sẽ được thêm bằng JavaScript -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Về chúng tôi</h4>
+          <p>Thể Thao 24h - Website tin tức thể thao hàng đầu Việt Nam</p>
+        </div>
+        <div class="footer-section">
+          <h4>Liên kết</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="football.html">Bóng đá</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Kết nối</h4>
+          <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 Thể Thao 24h. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Calendar Widget
+      function generateCalendar() {
+        const calendarDiv = document.getElementById("calendar-widget");
+        const date = new Date();
+        const month = date.getMonth();
+        const year = date.getFullYear();
+
+        const monthNames = [
+          "Tháng 1",
+          "Tháng 2",
+          "Tháng 3",
+          "Tháng 4",
+          "Tháng 5",
+          "Tháng 6",
+          "Tháng 7",
+          "Tháng 8",
+          "Tháng 9",
+          "Tháng 10",
+          "Tháng 11",
+          "Tháng 12",
+        ];
+
+        let calendarHTML = `<div class="calendar-header">${monthNames[month]} ${year}</div>`;
+        calendarHTML += `<div class="calendar-days">${date.getDate()}</div>`;
+
+        calendarDiv.innerHTML = calendarHTML;
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        generateCalendar();
+      });
+    </script>
+  </body>
+</html>

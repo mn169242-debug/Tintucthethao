@@ -1,0 +1,88 @@
+/* CSS riêng cho trang liên hệ */
+
+.contact-info {
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+.contact-form {
+  max-width: 600px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.submit-btn {
+  background-color: #2a5298;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #1e3c72;
+}
+
+.social-media {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social-link {
+  display: block;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  border-radius: 4px;
+  transition: opacity 0.3s;
+}
+
+.social-link:hover {
+  opacity: 0.9;
+}
+
+.social-link.facebook {
+  background-color: #3b5998;
+}
+
+.social-link.twitter {
+  background-color: #1da1f2;
+}
+
+.social-link.youtube {
+  background-color: #ff0000;
+}
+
+.social-link.instagram {
+  background-color: #e4405f;
+}

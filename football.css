@@ -1,0 +1,27 @@
+/* CSS riêng cho trang bóng đá */
+
+.ranking table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.ranking th,
+.ranking td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.ranking th {
+  background-color: #2a5298;
+  color: white;
+}
+
+.ranking tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.ranking tr:hover {
+  background-color: #e9e9e9;
+}

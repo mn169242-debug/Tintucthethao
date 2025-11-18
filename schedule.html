@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thể Thao 24h - Lịch thi đấu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="schedule.css" />
+  </head>
+  <body>
+    <!-- Banner -->
+    <header>
+      <div class="banner">
+        <h1>THỂ THAO 24H</h1>
+        <p>Cập nhật tin tức thể thao mới nhất</p>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="football.html">Bóng đá</a></li>
+          <li><a href="other-sports.html">Thể thao khác</a></li>
+          <li><a href="schedule.html" class="active">Lịch thi đấu</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="content">
+        <!-- Left Navigation -->
+        <aside class="left-nav">
+          <h3>Giải đấu</h3>
+          <ul>
+            <li><a href="#">Ngoại hạng Anh</a></li>
+            <li><a href="#">La Liga</a></li>
+            <li><a href="#">Serie A</a></li>
+            <li><a href="#">Bundesliga</a></li>
+            <li><a href="#">V.League</a></li>
+            <li><a href="#">SEA Games</a></li>
+          </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+          <h2>Lịch thi đấu</h2>
+
+          <div class="schedule-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Thời gian</th>
+                  <th>Giải đấu</th>
+                  <th>Trận đấu</th>
+                  <th>Kết quả</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>20:00, 15/05</td>
+                  <td>Ngoại hạng Anh</td>
+                  <td>Man City vs Chelsea</td>
+                  <td>1-0</td>
+                </tr>
+                <tr>
+                  <td>21:00, 16/05</td>
+                  <td>La Liga</td>
+                  <td>Barcelona vs Real Madrid</td>
+                  <td>2-1</td>
+                </tr>
+                <tr>
+                  <td>19:00, 17/05</td>
+                  <td>V.League</td>
+                  <td>Hà Nội vs Hồng Lĩnh Hà Tĩnh</td>
+                  <td>Chưa diễn ra</td>
+                </tr>
+                <tr>
+                  <td>18:00, 18/05</td>
+                  <td>SEA Games</td>
+                  <td>Việt Nam vs Indonesia (Bóng đá nam)</td>
+                  <td>Chưa diễn ra</td>
+                </tr>
+                <tr>
+                  <td>15:00, 19/05</td>
+                  <td>Wimbledon</td>
+                  <td>Djokovic vs Nadal</td>
+                  <td>Chưa diễn ra</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="map-container">
+            <h3>Địa điểm thi đấu</h3>
+            <div id="map">
+              <!-- Bản đồ sẽ được thêm ở đây -->
+              <img
+                src="images/stadium-map.jpg"
+                alt="Bản đồ sân vận động"
+                style="
+                  width: 100%;
+                  height: 300px;
+                  object-fit: cover;
+                  border-radius: 5px;
+                "
+              />
+            </div>
+          </div>
+        </main>
+
+        <!-- Right Navigation -->
+        <aside class="right-nav">
+          <h3>Lịch thi đấu sắp tới</h3>
+          <ul>
+            <li><a href="#">Man Utd vs Liverpool - 20/05</a></li>
+            <li><a href="#">Việt Nam vs Thái Lan - 21/05</a></li>
+            <li><a href="#">NBA Finals - 22/05</a></li>
+            <li><a href="#">French Open - 23/05</a></li>
+          </ul>
+
+          <div class="calendar">
+            <h3>Lịch</h3>
+            <div id="calendar-widget">
+              <!-- Calendar sẽ được thêm bằng JavaScript -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Về chúng tôi</h4>
+          <p>Thể Thao 24h - Website tin tức thể thao hàng đầu Việt Nam</p>
+        </div>
+        <div class="footer-section">
+          <h4>Liên kết</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="football.html">Bóng đá</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Kết nối</h4>
+          <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 Thể Thao 24h. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Calendar Widget
+      function generateCalendar() {
+        const calendarDiv = document.getElementById("calendar-widget");
+        const date = new Date();
+        const month = date.getMonth();
+        const year = date.getFullYear();
+
+        const monthNames = [
+          "Tháng 1",
+          "Tháng 2",
+          "Tháng 3",
+          "Tháng 4",
+          "Tháng 5",
+          "Tháng 6",
+          "Tháng 7",
+          "Tháng 8",
+          "Tháng 9",
+          "Tháng 10",
+          "Tháng 11",
+          "Tháng 12",
+        ];
+
+        let calendarHTML = `<div class="calendar-header">${monthNames[month]} ${year}</div>`;
+        calendarHTML += `<div class="calendar-days">${date.getDate()}</div>`;
+
+        calendarDiv.innerHTML = calendarHTML;
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        generateCalendar();
+      });
+    </script>
+  </body>
+</html>

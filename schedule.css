@@ -1,0 +1,41 @@
+/* CSS riêng cho trang lịch thi đấu */
+
+.schedule-table {
+  margin-bottom: 30px;
+}
+
+.schedule-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.schedule-table th {
+  background-color: #2a5298;
+  color: white;
+}
+
+.schedule-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.schedule-table tr:hover {
+  background-color: #e9e9e9;
+}
+
+.map-container {
+  margin-top: 30px;
+}
+
+.map-container h3 {
+  margin-bottom: 15px;
+  color: #2a5298;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
